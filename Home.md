@@ -34,7 +34,7 @@ He trabajado principalmente con **SQL** y el motor **MySQL**, aunque también co
     * Desarrollar un **BulkDownloader** dadas unas **URL**s.
     * Desarrollar un script para descargar **70k imágenes** (cada una sobre un producto diferente) de **Google** en menos de **15 horas** (*la descarga*).
 
-#### Estadísticas de Github:
+## Estadísticas de Github:
 <div style="display: flex; justify-content: center; align-items-center; flex-direction: row; flex-wrap: wrap;">
     <img style="margin: 2rem" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jofaval&theme=dark" />
     <img style="margin: 2rem" src="https://github-readme-stats.vercel.app/api/?username=jofaval&theme=dark" /> 
